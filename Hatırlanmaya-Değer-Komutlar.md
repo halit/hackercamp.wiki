@@ -12,7 +12,9 @@
 
 `ssh-add id_rsa`	      ssh ekleme
 
-`eval \`ssh-agent -s`/`	      shh add komutunda hata alırsak
+`eval 'ssh-agent -s'`	      shh add komutunda hata alırsak
+
+(ssh-agent -s kısmının tırnakları \` bunlarla olucak)
 
 `ssh -T git@github.com`	      Siteye ssh keyi ekledikten sonra aktifleştirmek için
 

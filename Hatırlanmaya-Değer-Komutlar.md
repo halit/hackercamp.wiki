@@ -17,8 +17,10 @@
 `git log -2` 		      Son 2 commit'i göster (id'lerle beraber)
 
 **Commit'leyip Push'ladıysak alttaki 2 satır ile geri alabiliriz**
+
 `git reset --hard commit_id`         Head commit değişiyoruz(girdiğimiz id head olucak)
 `git push origin master --force`     Head commit'e kadar olanlar kalıcak şekilde üstünü siliyoruz
 
 **Herhangi bir yerden Commit düzeltme**
+
 `git revert commit_id`		     İptal edilicek commit'in id'si girilir
